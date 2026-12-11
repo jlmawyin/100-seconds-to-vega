@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>100 Seconds to Vega</title>
+<link rel='icon' type='image/svg+xml' href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Crect width=%2716%27 height=%2716%27 fill=%27%2304060f%27/%3E%3Ccircle cx=%278%27 cy=%278%27 r=%275%27 fill=%27%234df3ff%27/%3E%3Ccircle cx=%278%27 cy=%278%27 r=%272%27 fill=%27%23ffb347%27/%3E%3C/svg%3E">
+<link rel='stylesheet' href='style.css'>
+</head>
+<body data-screen='title'>
+<canvas id='view' aria-label='Game view'></canvas>
+<div id='version'>v1.02 dic11</div>
+<label id='langbox'><span data-i18n='language'>Language</span> <select id='lang'><option value='en'>EN</option><option value='es'>ES</option></select></label>
+<section id='title' class='panel'>
+<h1 data-i18n='title'>100 SECONDS TO VEGA</h1>
+<p class='tag' data-i18n='tagline'></p>
+<p id='record' class='record'></p>
+<button id='start' class='big' data-i18n='start'>START</button>
+<p class='hint' data-i18n='controls'></p>
+</section>
+<button id='skip' hidden data-i18n='skip'>SKIP</button>
+<section id='results' hidden>
+<div id='blackbox' class='panel' hidden>
+<h2 data-i18n='lose'></h2>
+<p><b data-i18n='lastDamage'></b>: <span id='bb-source'></span></p>
+<p><b data-i18n='damageAmount'></b>: <span id='bb-amount'></span> <b data-i18n='atTime'></b> <span id='bb-time'></span></p>
+<p><b data-i18n='tip'></b>: <span id='bb-tip'></span></p>
+</div>
+<div id='win' class='panel' hidden>
+<h2 data-i18n='win'></h2>
+<div class='rankline'><span data-i18n='rank'></span> <span id='rank' class='rank'>-</span></div>
+<table id='breakdown'><tbody></tbody></table>
+<div id='initials' hidden>
+<p data-i18n='initials'></p>
+<div class='wheels'>
+<div class='wheel' data-i='0'><button class='up' aria-label='up'>▲</button><div class='letter' tabindex='0'>A</div><button class='down' aria-label='down'>▼</button></div>
+<div class='wheel' data-i='1'><button class='up' aria-label='up'>▲</button><div class='letter' tabindex='0'>A</div><button class='down' aria-label='down'>▼</button></div>
+<div class='wheel' data-i='2'><button class='up' aria-label='up'>▲</button><div class='letter' tabindex='0'>A</div><button class='down' aria-label='down'>▼</button></div>
+</div>
+<button id='initials-ok' class='big'>OK</button>
+</div>
+<h3 data-i18n='top10'></h3>
+<ol id='top10'></ol>
+</div>
+<div class='actions'><button id='play-again' class='big' data-i18n='playAgain'>PLAY AGAIN</button></div>
+</section>
+<script type='module' src='render.mjs'></script>
+</body>
+</html>
